@@ -1,7 +1,7 @@
 # Generated on release. Do not hand-edit version or sha256.
 cask "mark" do
-  version "0.0.82"
-  sha256 "139ac3392cc23e8200b25d1c6247dc6638619dab0773c1eb68fcb78e53a3cc8b"
+  version "0.0.83"
+  sha256 "a21352c216cc0152f6d6272d21437887701af2ec6b259bd965870433c8f2521a"
 
   # Universal (arm64 + x86_64) DMG — no on_arm / on_intel split needed.
   # Version-pinned URLs are immutable, so this sha256 cannot go stale.
